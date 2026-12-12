@@ -1,0 +1,5 @@
+out/
+__pycache__/
+*.mov
+*.mp4
+.DS_Store
